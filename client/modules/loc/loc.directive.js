@@ -5,5 +5,5 @@
 
 return {
   restrict: 'E',
-  templateUrl: '/modules/color/loc.template.html'
+  templateUrl: '/modules/loc/loc.template.html'
 };

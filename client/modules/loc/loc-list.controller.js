@@ -35,8 +35,8 @@ $scope.createLoc = function () {
         id: $scope.objId
     }, {
         coordinates: {
-            lat: $scope.lat,
-            lng: $scope.lng
+            lat: parseFloat($scope.lat),
+            lng: parseFloat($scope.lng)
         }
     });
     $scope.newLoc = null;
